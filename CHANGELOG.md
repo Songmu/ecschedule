@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.21.3](https://github.com/Songmu/ecschedule/compare/v0.21.2...v0.21.3) - 2026-12-02
+
+- Fix release uploads by updating ghr by @Songmu in https://github.com/Songmu/ecschedule/pull/361
+
 ## [v0.21.2](https://github.com/Songmu/ecschedule/compare/v0.21.1...v0.21.2) - 2026-12-01
 
 - build(deps): bump the aws group across 1 directory with 6 updates by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/338
