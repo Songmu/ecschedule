@@ -10,7 +10,7 @@ workflows:
     '.github/workflows/reviewdog.yaml':
         - 'actions/checkout@v7.0.1'
         - 'reviewdog/action-actionlint@v1.84.1'
-        - 'reviewdog/action-misspell@v1.31.0'
+        - 'reviewdog/action-misspell@v1.31.1'
         - 'reviewdog/action-staticcheck@v1.34.1'
     '.github/workflows/tagpr.yaml':
         - 'actions/checkout@v7.0.1'
@@ -54,9 +54,9 @@ dependencies:
         commit: 'sha1-ae857e78c1b42b3d0a49637181b09d3d56d402b4'
         owner_id: 48765237
         repo_id: 385059686
-    'reviewdog/action-misspell@v1.31.0':
-        ref: 'v1.31.0'
-        commit: 'sha1-c846b6b0996029d2d39540c8ffebebbd957072db'
+    'reviewdog/action-misspell@v1.31.1':
+        ref: 'v1.31.1'
+        commit: 'sha1-ebdfc4655a67997a255a63b9e4b71abf32c98e6b'
         owner_id: 48765237
         repo_id: 208637003
     'reviewdog/action-setup@d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f':

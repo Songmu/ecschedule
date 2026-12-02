@@ -33,7 +33,7 @@ jobs:
         with:
           persist-credentials: false
       - name: misspell
-        uses: reviewdog/action-misspell@v1.31.0
+        uses: reviewdog/action-misspell@v1.31.1
         with:
           reporter: github-pr-review
           level: warning
