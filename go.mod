@@ -13,7 +13,7 @@ require (
 	github.com/hexops/gotextdiff v1.0.3
 	github.com/kayac/go-config v0.7.0
 	github.com/pkg/errors v0.9.1
-	github.com/sergi/go-diff v1.4.0
+	github.com/sergi/go-diff v1.4.5
 	github.com/winebarrel/cronplan v1.10.5
 	golang.org/x/sync v0.25.0
 )
