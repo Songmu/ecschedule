@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/release.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@44694675825211faa026b3c33043df3e48a5fa00'
-        - 'tcnksm/ghr@766f869eacbbb086e8860cf0f0192dda6e8e67e1'
+        - 'tcnksm/ghr@fbaab599cbb6cf964deaa1a635bf4a90760c78fc'
     '.github/workflows/reviewdog.yaml':
         - 'actions/checkout@v7.0.1'
         - 'reviewdog/action-actionlint@v1.84.1'
@@ -16,7 +16,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@44694675825211faa026b3c33043df3e48a5fa00'
         - 'songmu/tagpr@v1.22.0'
-        - 'tcnksm/ghr@766f869eacbbb086e8860cf0f0192dda6e8e67e1'
+        - 'tcnksm/ghr@fbaab599cbb6cf964deaa1a635bf4a90760c78fc'
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
@@ -76,8 +76,8 @@ dependencies:
         commit: 'sha1-047aec4b6c0ce166f52958b5a97f5a3d927fd65b'
         owner_id: 177122
         repo_id: 524603982
-    'tcnksm/ghr@766f869eacbbb086e8860cf0f0192dda6e8e67e1':
-        ref: 'v0.18.3'
-        commit: 'sha1-766f869eacbbb086e8860cf0f0192dda6e8e67e1'
+    'tcnksm/ghr@fbaab599cbb6cf964deaa1a635bf4a90760c78fc':
+        ref: 'v0.18.6'
+        commit: 'sha1-fbaab599cbb6cf964deaa1a635bf4a90760c78fc'
         owner_id: 1256183
         repo_id: 22213849
