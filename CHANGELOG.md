@@ -1,5 +1,26 @@
 # Changelog
 
+## [v0.21.2](https://github.com/Songmu/ecschedule/compare/v0.21.1...v0.21.2) - 2026-12-01
+
+- build(deps): bump the aws group across 1 directory with 6 updates by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/338
+- build(deps): bump golang.org/x/sync from 0.23.0 to 0.24.0 in the golang-x group by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/333
+- build(deps): bump reviewdog/action-misspell from 1.30.1 to 1.30.2 by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/337
+- build(deps): bump reviewdog/action-staticcheck from 1.32.1 to 1.33.0 by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/336
+- build(deps): bump reviewdog/action-actionlint from 1.77.0 to 1.80.0 by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/335
+- build(deps): bump Songmu/tagpr from 1.21.0 to 1.21.2 by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/334
+- build(deps): bump actions/setup-go from 7.0.0 to 7.1.0 in the actions group by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/359
+- build(deps): bump reviewdog/action-actionlint from 1.80.0 to 1.84.1 by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/358
+- build(deps): bump reviewdog/action-staticcheck from 1.33.0 to 1.34.1 by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/357
+- build(deps): bump go.opentelemetry.io/otel/trace from 1.45.0 to 1.47.0 by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/356
+- build(deps): bump Songmu/tagpr from 1.21.2 to 1.22.0 by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/352
+- build(deps): bump reviewdog/action-misspell from 1.30.2 to 1.31.0 by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/351
+- build(deps): bump golang.org/x/sync from 0.24.0 to 0.25.0 in the golang-x group by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/350
+- build(deps): bump the aws group with 6 updates by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/345
+- build(deps): bump github.com/go-jose/go-jose/v4 from 4.1.4 to 4.1.6 by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/346
+- build(deps): bump go.opentelemetry.io/otel/sdk from 1.45.0 to 1.47.0 by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/355
+- build(deps): bump github.com/fujiwara/tfstate-lookup from 1.12.1 to 1.12.2 by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/347
+- Introduce GitHub Actions dependency lockfile by @Songmu in https://github.com/Songmu/ecschedule/pull/360
+
 ## [v0.21.1](https://github.com/Songmu/ecschedule/compare/v0.21.0...v0.21.1) - 2026-09-30
 
 - build(deps): bump reviewdog/action-misspell from 1.29.0 to 1.30.1 by @dependabot[bot] in https://github.com/Songmu/ecschedule/pull/324
