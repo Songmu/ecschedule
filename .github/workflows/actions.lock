@@ -15,7 +15,7 @@ workflows:
     '.github/workflows/tagpr.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@44694675825211faa026b3c33043df3e48a5fa00'
-        - 'songmu/tagpr@v1.22.0'
+        - 'songmu/tagpr@v1.22.1'
         - 'tcnksm/ghr@fbaab599cbb6cf964deaa1a635bf4a90760c78fc'
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
@@ -71,9 +71,9 @@ dependencies:
         repo_id: 262723301
         uses:
             - 'reviewdog/action-setup@d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f'
-    'songmu/tagpr@v1.22.0':
-        ref: 'v1.22.0'
-        commit: 'sha1-047aec4b6c0ce166f52958b5a97f5a3d927fd65b'
+    'songmu/tagpr@v1.22.1':
+        ref: 'v1.22.1'
+        commit: 'sha1-73186501bab29a71f1a712b7b2268ee84ba29ed4'
         owner_id: 177122
         repo_id: 524603982
     'tcnksm/ghr@fbaab599cbb6cf964deaa1a635bf4a90760c78fc':
